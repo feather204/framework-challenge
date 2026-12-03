@@ -358,6 +358,13 @@ input[type="submit"]:active {
   filter: brightness(var(--active-brightness));
 }
 
+#featured button {
+  flex: 0 0 auto;
+  margin-left: 50%;
+  margin-right: 50%;
+  margin-top: 1.5rem;
+}
+
 a b,
 a strong,
 button,
